@@ -16,12 +16,10 @@ MyML_Project/
 
 ## Installation
 Clone the repository:
-git clone https://github.com/your-username/MyML_Project.git
-cd MyML_Project
+git clone https://github.com/Puneet1223/GooglePlayStore_ML_Project.git
+cd /Users/puneetchhonker/GooglePlayStore_ML_Project
 Install required dependencies:
 pip install -r requirements.txt
-(Optional) If using Jupyter:
-jupyter notebook
 
 ## Usage
 Exploration & Training
